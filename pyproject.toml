@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wbc-ctr"
+version = "2.0.0"
+description = "Shape-NODE and Control-NODE: learned shape estimation and shape-aware whole-body control of continuum robots"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Mohammadreza Kasaei"}, {name = "Farshid Alambeigi"}, {name = "Mohsen Khadem"}]
+dependencies = ["torch>=2.1", "numpy>=1.24", "matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["wbc"]
